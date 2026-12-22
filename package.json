@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "import:species": "node scripts/importSpeciesMaster.js",
+    "seed:from-public": "node scripts/seedFromPublicData.js",
     "export:species": "node scripts/exportSpeciesMaster.js",
     "scrape": "node scripts/scrapeProducts.js",
     "test": "node --test"

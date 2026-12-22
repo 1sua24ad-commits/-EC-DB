@@ -293,7 +293,20 @@ WFOは半年ごと(6月・12月の至の日)に新版を出すため、更新し
 
 ---
 
-## 10. Phase 1(商品スクレイピング)の現状と制約
+## 10. GitHub Actionsによる毎日の自動更新
+
+`.github/workflows/daily-update.yml` が毎日 日本時間3:00 に動き、全サイトを再スクレイピングして
+`public-data/species_master.json` を更新し、変更があれば `main` に自動でコミットします(GitHub Pagesにもそのまま反映)。
+GitHubの「Actions」タブ →「公開DBの毎日更新」→「Run workflow」から手動でも実行できます。
+
+- GitHub上には元CSV(`data/source/`)と `data/cactus.db` が無いため、毎回 `public-data/species_master.json` から
+  保護種マスターとシノニムを復元(`npm run seed:from-public`)してからスクレイピングします。idも引き継がれます。
+- 取得に失敗したサイト(HTTP 429 等)は、前回の公開JSONの掲載がそのまま引き継がれます。
+  各サイトの取得件数・失敗は、Actionsの実行結果ページの「Summary」で確認できます。
+- CITES/IUCNのCSVやWFO索引を更新したときは、これまで通りPCで `import species` → `scrape products` → `export species`
+  を実行してコミットしてください。以降の自動更新はその新しいマスターを元に動きます。
+
+## 11. Phase 1(商品スクレイピング)の現状と制約
 
 ### 対応済みサイト(12サイト)
 

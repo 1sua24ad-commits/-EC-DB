@@ -1,0 +1,79 @@
+name: 公開DBの毎日更新
+
+on:
+  schedule:
+    # 毎日 18:00 UTC = 日本時間 3:00
+    - cron: '0 18 * * *'
+  workflow_dispatch: # Actionsタブから手動実行もできる
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash # pipefail を有効にし、tee を挟んでも失敗を検知する
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # 元CSVとローカルDBはリポジトリに無いので、公開JSONから保護種マスターを復元する
+      - name: 公開JSONからDBを復元
+        run: node scripts/seedFromPublicData.js
+
+      - name: テスト
+        run: npm test
+
+      - name: スクレイピング
+        run: npm run scrape 2>&1 | tee scrape.log
+
+      - name: 公開JSONを書き出し
+        run: npm run export:species 2>&1 | tee export.log
+
+      - name: 実行結果のまとめ
+        if: always()
+        run: |
+          {
+            echo '## サイトごとの取得結果'
+            echo '```'
+            grep -E '^=== |取得件数|失敗しました' scrape.log || true
+            echo '```'
+            echo '## 書き出し'
+            echo '```'
+            cat export.log || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 変更があればコミット
+        run: |
+          if git diff --quiet -- public-data/species_master.json; then
+            echo '品ぞろえに変更なし'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public-data/species_master.json
+          # コミットメッセージの本文にサイトごとの取得結果を残し、履歴から失敗サイトを追えるようにする
+          {
+            echo "data: 毎日の自動スクレイピングで公開DBを更新 ($(TZ=Asia/Tokyo date +%Y-%m-%d))"
+            echo
+            grep -E '^=== |取得件数|失敗しました' scrape.log | sed -E 's/^=== (.*) ===$/\1/' || true
+            echo
+            grep -E '引き継いだ|購入可能' export.log || true
+          } > commit-msg.txt
+          git commit -F commit-msg.txt
+          git push
