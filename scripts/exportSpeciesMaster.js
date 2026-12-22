@@ -1,8 +1,33 @@
-import { writeFileSync } from 'node:fs';
+import { writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { openDb } from './db.js';
 import { siteNameById } from './scrapers/siteRegistry.js';
+
+// DBに一度も取得記録が無いサイトの掲載情報は、前回の公開JSONから引き継ぐ。
+// GitHub Actionsでの毎日更新では、DBを公開JSONから毎回作り直すため products は今回の実行分しか無い。
+// そのままだと取得に失敗したサイト(HTTP 429 等)の掲載が丸ごと消えてしまうので、前回分を残す。
+// ローカルPCの cactus.db のように全サイトの履歴がある場合は、何も引き継がない。
+function loadPreviousListingsForMissingSites(db) {
+  if (!existsSync(OUTPUT_PATH)) return { bySpeciesId: new Map(), sites: [] };
+
+  const sitesInDb = new Set(
+    db.prepare('SELECT DISTINCT site_id FROM products').all().map((r) => r.site_id),
+  );
+  const previous = JSON.parse(readFileSync(OUTPUT_PATH, 'utf8'));
+  const bySpeciesId = new Map();
+  const carriedSites = new Set();
+  for (const s of previous) {
+    for (const listing of s.listings ?? []) {
+      if (sitesInDb.has(listing.siteId)) continue;
+      if (!(listing.siteId in siteNameById)) continue; // 登録から外したサイトは引き継がない
+      if (!bySpeciesId.has(s.id)) bySpeciesId.set(s.id, []);
+      bySpeciesId.get(s.id).push(listing);
+      carriedSites.add(listing.siteId);
+    }
+  }
+  return { bySpeciesId, sites: [...carriedSites] };
+}
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const OUTPUT_PATH = path.join(__dirname, '..', 'public-data', 'species_master.json');
@@ -31,7 +56,8 @@ function main() {
   // 残り続ける。サイトごとに「最後に取得に成功した実行」で見つかった商品だけを載せるため、
   // そのサイトの最新 last_checked_at から6時間以内に確認された行に限定する
   // (取得に失敗したサイトは前回実行分がそのまま最新なので、前回のデータが残る)。
-  const listingsBySpeciesId = new Map();
+  const carried = loadPreviousListingsForMissingSites(db);
+  const listingsBySpeciesId = carried.bySpeciesId;
   const productRows = db.prepare(`
     SELECT p.species_id, p.site_id, p.product_name, p.price, p.currency, p.in_stock, p.product_url
     FROM products p
@@ -57,6 +83,10 @@ function main() {
     });
   }
 
+  for (const listings of listingsBySpeciesId.values()) {
+    listings.sort((a, b) => (a.productName < b.productName ? -1 : a.productName > b.productName ? 1 : 0));
+  }
+
   const output = species.map((row) => ({
     id: row.id,
     scientificName: row.scientific_name,
@@ -74,6 +104,9 @@ function main() {
   const speciesWithListings = output.filter((s) => s.listings.length > 0).length;
   const totalListings = output.reduce((sum, s) => sum + s.listings.length, 0);
   console.log(`書き出し完了: ${output.length}件 → ${OUTPUT_PATH}`);
+  if (carried.sites.length > 0) {
+    console.log(`今回取得できなかったため前回の掲載を引き継いだサイト: ${carried.sites.join(', ')}`);
+  }
   console.log(`購入可能サイト情報あり: ${speciesWithListings}種(のべ${totalListings}商品)`);
 
   db.close();
