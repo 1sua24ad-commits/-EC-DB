@@ -243,7 +243,7 @@
         "price": 54,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#81.22"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#81.22"
       },
       {
         "siteId": "cactus-hobby",
@@ -271,15 +271,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#115.0010.D"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS agavoides PP 208, Tula, Tam., brzykvetoucí miniaturka, (c), 24,-",
-        "price": 24,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#81.00"
       },
       {
         "siteId": "cactus-hobby",
@@ -374,65 +365,11 @@
       {
         "siteId": "cact-cz",
         "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS agavoides f. PP 208A (zachari) - 40 km jv. od Tula, Santa Maria, Tam. 50x, 98,-",
-        "price": 98,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#81.14"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS agavoides f. PP 208A (zachari) - 40 km jv. od Tula, Santa Maria, Tam., (c), 28,-",
-        "price": 28,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#81.10"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS agavoides v. sanluisensis GM 1102, Cero Grande, SLP, (c), 33,-",
-        "price": 33,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#81.26"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS agavoides v. sanluisensis GM 1102, Cero Grande, SLP, 50x, 115,-",
-        "price": 115,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#81.27"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS agavoides, 100x, 154,-",
-        "price": 154,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#80.11"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS agavoides, 50x, 77,-",
-        "price": 77,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#80.10"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
         "productName": "ARIOCARPUS agavoides, Lucio Vasquez, TAM., RS 1308, (c), 20,-",
         "price": 20,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#80.23"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#80.23"
       },
       {
         "siteId": "cact-cz",
@@ -441,7 +378,7 @@
         "price": 70,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#80.24"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#80.24"
       },
       {
         "siteId": "cact-cz",
@@ -450,7 +387,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#80.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#80.00"
       },
       {
         "siteId": "cactus-hobby",
@@ -600,7 +537,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Ariocarpus agavoides VM 804 San Ignacio, SLP - 3 cm",
-        "price": 22.26,
+        "price": 22.27,
         "currency": null,
         "inStock": false,
         "productUrl": "https://hajek-cactus.com/products/ariocarpus-agavoides-vm-804-san-ignacio-slp-3-cm"
@@ -745,7 +682,7 @@
         "price": 1600,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#81.55"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#81.55"
       },
       {
         "siteId": "cact-cz",
@@ -754,7 +691,7 @@
         "price": 810,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#81.53"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#81.53"
       },
       {
         "siteId": "cact-cz",
@@ -763,7 +700,7 @@
         "price": 33,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#81.50"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#81.50"
       },
       {
         "siteId": "cact-cz",
@@ -772,7 +709,7 @@
         "price": 230,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#81.52"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#81.52"
       },
       {
         "siteId": "cact-cz",
@@ -781,7 +718,7 @@
         "price": 115,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#81.51"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#81.51"
       },
       {
         "siteId": "cactus-hobby",
@@ -1115,7 +1052,7 @@
         "price": 34,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#83.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#83.00"
       },
       {
         "siteId": "cact-cz",
@@ -1124,7 +1061,7 @@
         "price": 800,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#83.21"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#83.21"
       },
       {
         "siteId": "cact-cz",
@@ -1133,7 +1070,7 @@
         "price": 119,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#83.10"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#83.10"
       },
       {
         "siteId": "cact-cz",
@@ -1142,7 +1079,7 @@
         "price": 420,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#83.20"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#83.20"
       },
       {
         "siteId": "cactus-hobby",
@@ -1197,15 +1134,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#115.0185.D"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS fissuratus PP 802, 2,5 km sev. od Coyame, Chih., velmi ploché tuberkule, (c), 30,-",
-        "price": 30,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#83.30"
       },
       {
         "siteId": "cactus-hobby",
@@ -1358,7 +1286,7 @@
         "price": 35,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#84.30"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#84.30"
       },
       {
         "siteId": "cact-cz",
@@ -1367,7 +1295,7 @@
         "price": 122,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#84.31"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#84.31"
       },
       {
         "siteId": "cact-cz",
@@ -1376,7 +1304,7 @@
         "price": 870,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#84.50"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#84.50"
       },
       {
         "siteId": "cact-cz",
@@ -1385,7 +1313,7 @@
         "price": 245,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#84.40"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#84.40"
       },
       {
         "siteId": "cactus-hobby",
@@ -1421,7 +1349,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#84.20"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#84.20"
       },
       {
         "siteId": "cact-cz",
@@ -1430,7 +1358,7 @@
         "price": 154,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#84.27"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#84.27"
       },
       {
         "siteId": "cact-cz",
@@ -1439,7 +1367,7 @@
         "price": 77,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#84.26"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#84.26"
       },
       {
         "siteId": "cactus-hobby",
@@ -1505,24 +1433,6 @@
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#116.0260.F"
       },
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS fissuratus var. hintonii, Palmas, SLP., RS 279, (c), 18,-",
-        "price": 18,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#84.22"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS fissuratus var. hintonii, Palmas, SLP., RS 279, 50x, 63,-",
-        "price": 63,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#84.23"
-      },
-      {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
         "productName": "ARIOCARPUS fissuratus var. intermedius RS 1258 (10 seeds)",
@@ -1534,38 +1444,11 @@
       {
         "siteId": "cact-cz",
         "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS fissuratus, (c), 18,-",
-        "price": 18,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#84.00"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS fissuratus, 100x, 126,-",
-        "price": 126,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#84.10"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS fissuratus, 500x, 450,-",
-        "price": 450,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#84.14"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
         "productName": "ARIOCARPUS fissuratus, RS 1255, Nuevo Yucatán,Paila, (c), 26,-",
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#83.61"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#83.61"
       },
       {
         "siteId": "cact-cz",
@@ -1574,7 +1457,7 @@
         "price": 91,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#83.62"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#83.62"
       },
       {
         "siteId": "kaktus-koehres",
@@ -1638,33 +1521,6 @@
         "currency": "EUR",
         "inStock": null,
         "productUrl": "https://www.kaktus-koehres.de/shop/product_info.php?products_id=1695"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS lloydii GM 427, Parras, Coah., (c), 18,-",
-        "price": 18,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#92.43"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS lloydii GM 427, Parras, Coah., 50x, 63,-",
-        "price": 63,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#92.44"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS lloydii PP 1085, East of Viesca, next to Rio Nazas, Coah., (c), 35,-",
-        "price": 35,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#92.21"
       },
       {
         "siteId": "cactus-hobby",
@@ -1736,7 +1592,7 @@
         "price": 20,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#91.90"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#91.90"
       },
       {
         "siteId": "cact-cz",
@@ -1745,16 +1601,7 @@
         "price": 140,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#91.92"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS lloydii, 50x, 70,-",
-        "price": 70,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#91.91"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#91.92"
       },
       {
         "siteId": "cactus-hobby",
@@ -2753,42 +2600,6 @@
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#115.0989.D"
       },
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS kotschoubeyanus ssp. sladkovskyi PP 423, San Francisco, SLP., (c), 32,-",
-        "price": 32,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#89.50"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS kotschoubeyanus ssp. sladkovskyi PP 423, San Francisco, SLP., 50x, 112,-",
-        "price": 112,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#89.51"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS kotschoubeyanus ssp. sladkovskyi PP 804, La Morita, SLP, (c), 32,-",
-        "price": 32,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#89.53"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS kotschoubeyanus ssp. sladkovskyi PP 804, La Morita, SLP, 50x, 112,-",
-        "price": 112,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#89.56"
-      },
-      {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
         "productName": "ARIOCARPUS kotschoubeyanus v. albiflorus (10 seeds)",
@@ -2834,15 +2645,6 @@
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#115.0345.F"
       },
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS kotschoubeyanus v. albiflorus GM 144 (RS 603), Tula, Tam., (c), 34,-",
-        "price": 34,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#89.13"
-      },
-      {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
         "productName": "ARIOCARPUS kotschoubeyanus v. albiflorus PP 411 (100 seeds)",
@@ -2876,16 +2678,7 @@
         "price": 32,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#89.10"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS kotschoubeyanus v. albiflorus PP 411, 50x, 110,-",
-        "price": 110,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#89.11"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#89.10"
       },
       {
         "siteId": "cactus-hobby",
@@ -2913,15 +2706,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#115.0360.D"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS kotschoubeyanus v. albiflorus, (c), 26,-",
-        "price": 26,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#89.12"
       },
       {
         "siteId": "cactus-hobby",
@@ -3075,15 +2859,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#115.1004.D"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS kotschoubeyanus, (c), 12,-",
-        "price": 12,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#89.05"
       },
       {
         "siteId": "cactus-hobby",
@@ -3735,7 +3510,7 @@
         "price": 48,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#82.30"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#82.30"
       },
       {
         "siteId": "cactus-hobby",
@@ -3852,7 +3627,7 @@
         "price": 27,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#82.10"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#82.10"
       },
       {
         "siteId": "cact-cz",
@@ -3861,25 +3636,7 @@
         "price": 95,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#82.11"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS confusus PP 420, forma s bílým květem, (c), 40,-",
-        "price": 40,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#82.25"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS confusus PP 420, forma s bílým květem, 50x, 140,-",
-        "price": 140,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#82.26"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#82.11"
       },
       {
         "siteId": "cactus-hobby",
@@ -3920,56 +3677,11 @@
       {
         "siteId": "cact-cz",
         "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS confusus PP 581, (MM 125), 100x, 203,-",
-        "price": 203,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#82.60"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
         "productName": "ARIOCARPUS confusus PP 581, Marmolejos, NL, (trojhranné tuberkule), (c), 29,-",
         "price": 29,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#82.50"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS confusus PP 581, Marmolejos, NL, (trojhranné tuberkule), 50x, 101,-",
-        "price": 101,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#82.51"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS confusus PP 585, nad Aramberri, NL, (c), 28,-",
-        "price": 28,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#82.45"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS confusus PP 585, nad Aramberri, NL, 100x, 196,-",
-        "price": 196,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#82.47"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS confusus PP 585, nad Aramberri, NL, 50x, 98,-",
-        "price": 98,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#82.46"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#82.50"
       },
       {
         "siteId": "cactus-hobby",
@@ -4082,20 +3794,11 @@
       {
         "siteId": "cact-cz",
         "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS furfuraceus PP 1165, La Paloma, semena z kristátních rostlin, (e), 60,-",
-        "price": 60,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#86.62"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
         "productName": "ARIOCARPUS furfuraceus PP 1165, La Paloma, semena z kristátních rostlin, 100x, 210,-",
         "price": 210,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#86.64"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#86.64"
       },
       {
         "siteId": "cact-cz",
@@ -4104,7 +3807,7 @@
         "price": 105,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#86.63"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#86.63"
       },
       {
         "siteId": "cactus-hobby",
@@ -4161,6 +3864,15 @@
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#115.0310.F"
       },
       {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "ARIOCARPUS furfuraceus RS 094, Huasteca Canyon, NL, (c), 24,-",
+        "price": 24,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#86.80"
+      },
+      {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
         "productName": "ARIOCARPUS furfuraceus RS 1155 (25 seeds)",
@@ -4168,24 +3880,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#115.0311.D"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS furfuraceus RS 94, Huasteca Canyon, NL, (c), 24,-",
-        "price": 24,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#86.80"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS furfuraceus RS 94, Huasteca Canyon, NL, 50x, 84,-",
-        "price": 84,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#86.81"
       },
       {
         "siteId": "cactus-hobby",
@@ -4212,7 +3906,7 @@
         "price": 34,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#86.40"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#86.40"
       },
       {
         "siteId": "cact-cz",
@@ -4221,7 +3915,7 @@
         "price": 119,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#86.41"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#86.41"
       },
       {
         "siteId": "cact-cz",
@@ -4230,7 +3924,7 @@
         "price": 230,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#86.50"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#86.50"
       },
       {
         "siteId": "cactus-hobby",
@@ -4302,7 +3996,7 @@
         "price": 20,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#86.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#86.00"
       },
       {
         "siteId": "cact-cz",
@@ -4311,7 +4005,7 @@
         "price": 140,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#86.31"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#86.31"
       },
       {
         "siteId": "cact-cz",
@@ -4320,16 +4014,7 @@
         "price": 70,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#86.30"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS hintonii x retusus GM 1829, přírodní hybrid, Sierra Jicote, SLP, (c) , 55,-",
-        "price": 55,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#84.56"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#86.30"
       },
       {
         "siteId": "cactus-hobby",
@@ -4446,7 +4131,7 @@
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#92.92"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#92.92"
       },
       {
         "siteId": "cactus-hobby",
@@ -4519,15 +4204,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#115.0535.F"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS retusus MKr 10/02, km 103/87, Coah., (c), 24,-",
-        "price": 24,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#94.85"
       },
       {
         "siteId": "cactus-hobby",
@@ -4680,7 +4356,7 @@
         "price": 29,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#93.10"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#93.10"
       },
       {
         "siteId": "cact-cz",
@@ -4689,7 +4365,7 @@
         "price": 203,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#93.12"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#93.12"
       },
       {
         "siteId": "cact-cz",
@@ -4698,7 +4374,7 @@
         "price": 101,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#93.11"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#93.11"
       },
       {
         "siteId": "cactus-hobby",
@@ -4748,29 +4424,11 @@
       {
         "siteId": "cact-cz",
         "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS retusus f. PP 378, 7km jižně od Las Tablas, SLP, (c), 22,-",
-        "price": 22,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#94.20"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS retusus f. PP 378, 7km jižně od Las Tablas, SLP, 50x, 77,-",
-        "price": 77,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#94.21"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
         "productName": "ARIOCARPUS retusus f. magnificus, Las Tablas, obrovské bílé květy, 50x, 101,-",
         "price": 101,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#94.95"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#94.95"
       },
       {
         "siteId": "cact-cz",
@@ -4779,7 +4437,7 @@
         "price": 29,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#94.94"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#94.94"
       },
       {
         "siteId": "cactus-hobby",
@@ -4789,24 +4447,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#115.0678.D"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS retusus f. minimus PP 569, Echido Nuncio, SLP, (c), 25,-",
-        "price": 25,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#92.50"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS retusus f. minimus PP 569, smetanově bílé květy, 50x, 87,-",
-        "price": 87,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#92.60"
       },
       {
         "siteId": "cactus-hobby",
@@ -4824,7 +4464,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#92.64"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#92.64"
       },
       {
         "siteId": "cact-cz",
@@ -4833,7 +4473,7 @@
         "price": 154,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#92.66"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#92.66"
       },
       {
         "siteId": "cact-cz",
@@ -4842,7 +4482,7 @@
         "price": 554,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#92.67"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#92.67"
       },
       {
         "siteId": "cact-cz",
@@ -4851,7 +4491,7 @@
         "price": 77,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#92.65"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#92.65"
       },
       {
         "siteId": "cactus-hobby",
@@ -4932,7 +4572,16 @@
         "price": 24,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#93.44"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#93.44"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "ARIOCARPUS retusus v. scapharostroides KPP 2242, Santa Rita, SLP, (c), 25,-",
+        "price": 25,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#93.53"
       },
       {
         "siteId": "cactus-hobby",
@@ -4959,7 +4608,7 @@
         "price": 32,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#93.30"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#93.30"
       },
       {
         "siteId": "cact-cz",
@@ -4968,7 +4617,7 @@
         "price": 112,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#93.31"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#93.31"
       },
       {
         "siteId": "cactus-hobby",
@@ -5013,7 +4662,7 @@
         "price": 25,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#93.35"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#93.35"
       },
       {
         "siteId": "cact-cz",
@@ -5022,7 +4671,7 @@
         "price": 87,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#93.37"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#93.37"
       },
       {
         "siteId": "cact-cz",
@@ -5031,7 +4680,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#93.34"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#93.34"
       },
       {
         "siteId": "cactus-hobby",
@@ -5049,7 +4698,7 @@
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#93.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#93.00"
       },
       {
         "siteId": "cactus-hobby",
@@ -6171,7 +5820,16 @@
         "price": 70,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#95.10"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#95.10"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "ARIOCARPUS scapharostrus PP 568, 50x, 250,-",
+        "price": 250,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#95.11"
       },
       {
         "siteId": "cactus-hobby",
@@ -6181,24 +5839,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#115.1007.D"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS scapharostrus RS 2852, El Barrial, NL., (c), 54,-",
-        "price": 54,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#95.08"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS scapharostrus RS 2852, El Barrial, NL., 50x, 189,-",
-        "price": 189,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#95.09"
       },
       {
         "siteId": "cactus-hobby",
@@ -6244,6 +5884,15 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#115.0742.D"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "ARIOCARPUS scapharostrus v. swobodae (měkká drobná f.) PP 365, Las Adjuntas, NL, (c), 70,-",
+        "price": 70,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#95.40"
       },
       {
         "siteId": "wonderful-cactus",
@@ -6634,24 +6283,6 @@
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#115.0822.D"
       },
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS trigonus f. elongatus PP 231, San Antonio, Tam., (c), 20,-",
-        "price": 20,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#96.49"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS trigonus f. elongatus PP 231, San Antonio, Tam., 50x, 70,-",
-        "price": 70,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#96.50"
-      },
-      {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
         "productName": "ARIOCARPUS trigonus f. elongatus RS 220 (25 seeds)",
@@ -6703,7 +6334,7 @@
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#97.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#97.00"
       },
       {
         "siteId": "cactus-moravia",
@@ -6787,15 +6418,6 @@
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#115.0865.D"
       },
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS trigonus v. minor GM 254, San Vincente, Tam., (e), 55,-",
-        "price": 55,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#96.21"
-      },
-      {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
         "productName": "ARIOCARPUS trigonus v. minor PP 247 (500 seeds)",
@@ -6825,11 +6447,20 @@
       {
         "siteId": "cact-cz",
         "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ARIOCARPUS trigonus v. minor PP 442, San Vicente, Tam., 50x, 90,-",
-        "price": 90,
+        "productName": "ARIOCARPUS trigonus v. minor PP 427 (MM 106, KPP 427), miniaturka, 100x, 224,-",
+        "price": 224,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#96.11"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#97.35"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "ARIOCARPUS trigonus v. minor PP 427, Jaumave, Tam., (e), 65,-",
+        "price": 65,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#97.30"
       },
       {
         "siteId": "cact-cz",
@@ -6838,7 +6469,7 @@
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#96.10"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#96.10"
       },
       {
         "siteId": "cact-cz",
@@ -6847,7 +6478,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#97.87"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#97.87"
       },
       {
         "siteId": "kaktusy-webzdarma",
@@ -7764,24 +7395,6 @@
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#125.0800.F"
       },
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ASTROPHYTUM asterias f. Rio Grande City, Tx., imp. St. Brack, 100x, 154,-",
-        "price": 154,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#136.92"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ASTROPHYTUM asterias f. Rio Grande City, Tx., import St. Brack, (e), 22,-",
-        "price": 22,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#136.91"
-      },
-      {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
         "productName": "ASTROPHYTUM asterias f. nudum (100 seeds)",
@@ -7807,15 +7420,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#125.1076.D"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ASTROPHYTUM asterias nudum, KIKKO SNOW, jap. hyb., zelené tělo, řídké veliké areoly, (c), 28,-",
-        "price": 28,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#136.81"
       },
       {
         "siteId": "kaktus-koehres",
@@ -7899,51 +7503,6 @@
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#125.1061.D"
       },
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ASTROPHYTUM asterias, (e), 18,-",
-        "price": 18,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#136.00"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ASTROPHYTUM asterias, 1000x, 882,-",
-        "price": 882,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#136.13"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ASTROPHYTUM asterias, 100x, 126,-",
-        "price": 126,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#136.11"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ASTROPHYTUM asterias, 500x, 456,-",
-        "price": 456,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#136.12"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ASTROPHYTUM asterias, 50x, 63,-",
-        "price": 63,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#136.10"
-      },
-      {
         "siteId": "kaktus-koehres",
         "siteName": "Kaktus Köhres",
         "productName": "ASTROPHYTUM asterias, hybride mix 10K",
@@ -7968,7 +7527,7 @@
         "price": 30,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#175.30"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#175.30"
       },
       {
         "siteId": "cact-cz",
@@ -7977,7 +7536,7 @@
         "price": 210,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#175.32"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#175.32"
       },
       {
         "siteId": "cact-cz",
@@ -7986,7 +7545,7 @@
         "price": 700,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#175.33"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#175.33"
       },
       {
         "siteId": "cact-cz",
@@ -7995,7 +7554,7 @@
         "price": 105,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#175.31"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#175.31"
       },
       {
         "siteId": "cactus-hobby",
@@ -8032,15 +7591,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#125.1054.D"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ASTROPHYTUM myriostigma v. nudum Japan hybr. Ad Pakkosta, velmi krásná!, (c), 30,-",
-        "price": 30,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#155.21"
       },
       {
         "siteId": "cactus-hobby",
@@ -8094,16 +7644,7 @@
         "price": 16,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#155.00"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ASTROPHYTUM myriostigma v. nudum, 50x, 56,-",
-        "price": 56,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#155.10"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#155.00"
       },
       {
         "siteId": "cactus-hobby",
@@ -8126,20 +7667,20 @@
       {
         "siteId": "cact-cz",
         "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ASTROPHYTUM niveum f. nudum, temně zelené tělo, tvrdé černé trny, (e), 24,-",
-        "price": 24,
+        "productName": "ASTROPHYTUM niveum f. nudum, krásné žluté květy, tvrdé černé trny, 100x, 84,-",
+        "price": 84,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#164.60"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#164.61"
       },
       {
         "siteId": "cact-cz",
         "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ASTROPHYTUM niveum f. nudum, temně zelené tělo, tvrdé černé trny, 100x, 84,-",
-        "price": 84,
+        "productName": "ASTROPHYTUM niveum f. nudum, temně zelené tělo, tvrdé černé trny, (e), 24,-",
+        "price": 24,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#164.61"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#164.60"
       },
       {
         "siteId": "cact-cz",
@@ -8148,7 +7689,7 @@
         "price": 309,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#164.69"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#164.69"
       },
       {
         "siteId": "cact-cz",
@@ -8157,7 +7698,7 @@
         "price": 42,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#164.59"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#164.59"
       },
       {
         "siteId": "cactus-hobby",
@@ -8193,7 +7734,7 @@
         "price": 18,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#164.90"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#164.90"
       },
       {
         "siteId": "cact-cz",
@@ -8202,7 +7743,7 @@
         "price": 63,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#164.91"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#164.91"
       },
       {
         "siteId": "cactus-hobby",
@@ -8221,24 +7762,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#125.1073.D"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ASTROPHYTUM ornatum f. nudum, (c), 16,-",
-        "price": 16,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#169.20"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ASTROPHYTUM ornatum f. nudum, 50x, 56,-",
-        "price": 56,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#169.30"
       },
       {
         "siteId": "malej-jarda",
@@ -8760,15 +8283,6 @@
     ],
     "listings": [
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ASTROPHYTUM caput-medusae PP 1569, 50x, 189,-",
-        "price": 189,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#147.11"
-      },
-      {
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Astrophytum caput-medusae",
@@ -8926,7 +8440,7 @@
         "price": 36,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#292.10"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#292.10"
       },
       {
         "siteId": "cact-cz",
@@ -8935,7 +8449,7 @@
         "price": 700,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#292.32"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#292.32"
       },
       {
         "siteId": "cact-cz",
@@ -8944,7 +8458,7 @@
         "price": 105,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#292.21"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#292.21"
       },
       {
         "siteId": "cact-cz",
@@ -8953,7 +8467,7 @@
         "price": 390,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#292.30"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#292.30"
       },
       {
         "siteId": "cactus-hobby",
@@ -9061,7 +8575,7 @@
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#292.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#292.00"
       },
       {
         "siteId": "rare-cacti-top",
@@ -9823,7 +9337,7 @@
         "price": 34,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#567.50"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#567.50"
       },
       {
         "siteId": "cact-cz",
@@ -9832,25 +9346,7 @@
         "price": 18,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#567.56"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "COPIAPOA leonensis RS 1941, Mina Leones, chile, (e), 30,-",
-        "price": 30,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#567.53"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "COPIAPOA leonensis RS 1941, Mina Leones, chile, 100x, 105,-",
-        "price": 105,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#567.54"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#567.56"
       },
       {
         "siteId": "cactus-moravia",
@@ -10094,7 +9590,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#571.52"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#571.52"
       },
       {
         "siteId": "wonderful-cactus",
@@ -10174,15 +9670,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#230.0371.D"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "COPIAPOA solaris KPP 2025, Caleta Botija, (c), 100,-",
-        "price": 100,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#583.62"
       },
       {
         "siteId": "kaktusy-webzdarma",
@@ -10338,15 +9825,6 @@
       "Coryphantha werdermannii unguispina"
     ],
     "listings": [
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "CORYPHANTHA werdermannii GM 105, Buena Vista, Coah., (e), 22,-",
-        "price": 22,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#724.50"
-      },
       {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
@@ -10544,7 +10022,7 @@
         "price": 30,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#757.20"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#757.20"
       },
       {
         "siteId": "cactus-hobby",
@@ -10590,15 +10068,6 @@
         "currency": "EUR",
         "inStock": null,
         "productUrl": "https://www.kaktus-koehres.de/shop/product_info.php?products_id=9057"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "DISCOCACTUS směs druhů, 50x, 70,-",
-        "price": 70,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#797.00"
       },
       {
         "siteId": "kaktus-koehres",
@@ -10653,6 +10122,15 @@
         "currency": "EUR",
         "inStock": null,
         "productUrl": "https://www.kaktus-koehres.de/shop/product_info.php?products_id=4606"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "DISCOCACTUS spec. HU 357a, (c), 20,-",
+        "price": 20,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#787.20"
       },
       {
         "siteId": "wonderful-cactus",
@@ -10725,15 +10203,6 @@
         "currency": "EUR",
         "inStock": null,
         "productUrl": "https://www.kaktus-koehres.de/shop/product_info.php?products_id=2162"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "DISCOCACTUS bahiensis HU 437, Bahia, Brazil., (c), 26,-",
-        "price": 26,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#757.15"
       },
       {
         "siteId": "kaktus-koehres",
@@ -10857,7 +10326,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#770.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#770.00"
       },
       {
         "siteId": "cact-cz",
@@ -10866,7 +10335,7 @@
         "price": 77,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#770.01"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#770.01"
       },
       {
         "siteId": "succseed",
@@ -11423,38 +10892,20 @@
       {
         "siteId": "cact-cz",
         "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "DISCOCACTUS latispinus HU 639, (e) , 42,-",
-        "price": 42,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#763.62"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "DISCOCACTUS latispinus HU 639, Francisco Dumont, Minas Gerais, Braz., (c), 26,-",
-        "price": 26,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#763.20"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "DISCOCACTUS latispinus f. nigrispinus, nádherná vůně, noční květ, (50), 64,-",
-        "price": 64,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#763.66"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
         "productName": "DISCOCACTUS latispinus f. nigrispinus, nádherná vůně, noční květ, (e), 32,-",
         "price": 32,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#763.65"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#763.65"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "DISCOCACTUS latispinus f. nigrispinus, nádherná vůně, noční květ, 50x, 64,-",
+        "price": 64,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#763.66"
       },
       {
         "siteId": "cact-cz",
@@ -11463,25 +10914,7 @@
         "price": 30,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#763.60"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "DISCOCACTUS latispinus, dl. trny, 50x, 105,-",
-        "price": 105,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#763.61"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "DISCOCACTUS placentiformis HU 105, (c), 26,-",
-        "price": 26,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#770.60"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#763.60"
       },
       {
         "siteId": "cactus-hobby",
@@ -11508,7 +10941,7 @@
         "price": 40,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#787.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#787.00"
       },
       {
         "siteId": "kaktus-koehres",
@@ -11721,24 +11154,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#265.0075.D"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ECHINOCEREUS lindsayi PP 1513.1, neuvěřitelně silné trny, Yaraguay, B. Cal., (e), 28,-",
-        "price": 28,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#914.00"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ECHINOCEREUS lindsayi PP 1513.1, neuvěřitelně silné trny, Yaraguay, B. Cal., 100x, 98,-",
-        "price": 98,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#914.01"
       },
       {
         "siteId": "hajek-cactus",
@@ -12075,7 +11490,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#3735.13"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#3735.13"
       },
       {
         "siteId": "cact-cz",
@@ -12084,7 +11499,7 @@
         "price": 77,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#3735.14"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#3735.14"
       },
       {
         "siteId": "malej-jarda",
@@ -12336,15 +11751,6 @@
         "productUrl": "https://www.kaktus-koehres.de/shop/product_info.php?products_id=8916"
       },
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ESCOBARIA orcuttii GM 990, Jose Ortiz de Dominquez, Chih., (e), 16,-",
-        "price": 16,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1367.18"
-      },
-      {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
         "productName": "ESCOBARIA orcuttii v. macraxina SB 372 (25 seeds)",
@@ -12387,7 +11793,7 @@
         "price": 20,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1374.33"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1374.33"
       },
       {
         "siteId": "adblps",
@@ -13253,7 +12659,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#2088.01"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#2088.01"
       },
       {
         "siteId": "cact-cz",
@@ -13262,7 +12668,7 @@
         "price": 77,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#2088.02"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#2088.02"
       },
       {
         "siteId": "cactus-moravia",
@@ -13317,6 +12723,24 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://cactus-moravia.eu/wp-content/uploads/2026/11/COLUMNAR_CACTI_PERU_BOLIVIA_SOUTH_AMERICA_SPECIAL_EDITION_SEEDLIST_DECEMBER_2026_JANUARY_2027.xlsx#PBZ-0027"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "HAAGEOCEREUS pseudomelanostele ssp. chryseus RS 3293, (žluté trny), cesta PE 3N, Pygmaeoc. biblii, (e), 22,-",
+        "price": 22,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#2088.50"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "HAAGEOCEREUS pseudomelanostele ssp. chryseus RS 3293, (žluté trny), cesta PE 3N, Pygmaeoc. biblii, 100x, 70,-",
+        "price": 70,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#2088.51"
       },
       {
         "siteId": "cactus-hobby",
@@ -14152,16 +13576,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#3072.03"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "MAMMILLARIA prolifera RS 113, Huasteca Caňon, NL, 100x, 77,-",
-        "price": 77,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#3072.04"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#3072.03"
       },
       {
         "siteId": "cactus-hobby",
@@ -14189,15 +13604,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#430.0291.D"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "MAMMILLARIA prolifera var. texana MSV 17, Texas, USA., (e), 18,-",
-        "price": 18,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#3073.16"
       },
       {
         "siteId": "succseed",
@@ -15012,25 +14418,7 @@
         "price": 18,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5330.30"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "SOLISIA pectinata PP 663, Puebla, Mx., bílá miniatura, 100x, 130,-",
-        "price": 130,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5330.32"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "SOLISIA pectinata PP 663, Puebla, Mx., bílá miniatura, 50x, 63,-",
-        "price": 63,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5330.31"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5330.30"
       },
       {
         "siteId": "cactus-hobby",
@@ -15049,15 +14437,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#625.0025.D"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "SOLISIA pectinata, nažloutlé květy, bílé husté trny, (e), 20,-",
-        "price": 20,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5330.00"
       },
       {
         "siteId": "kaktusy-webzdarma",
@@ -15294,33 +14673,6 @@
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#430.5313.A"
       },
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "MAMMILLARIA theresae PP 1459, Passo Coneto, Dur., (c), 65,-",
-        "price": 65,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#3166.11"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "MAMMILLARIA theresae PP 1459, Passo Coneto, Dur., 100x, 450,-",
-        "price": 450,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#3166.13"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "MAMMILLARIA theresae PP 1459, Passo Coneto, Dur., 50x, 200,-",
-        "price": 200,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#3166.12"
-      },
-      {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
         "productName": "MAMMILLARIA theresae SB 493 (25 seeds)",
@@ -15355,15 +14707,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#430.5332.A"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "MAMMILLARIA theresae, velkokvětá atraktivní miniatura, (c), 35,-",
-        "price": 35,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#3166.00"
       },
       {
         "siteId": "hajek-cactus",
@@ -15802,33 +15145,6 @@
         "currency": "EUR",
         "inStock": null,
         "productUrl": "https://www.kaktus-koehres.de/shop/product_info.php?products_id=2295"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "SUBMATUCANA madisoniorum v. albiflora, (bělokvětá!) (c), 16,-",
-        "price": 16,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5365.30"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "SUBMATUCANA madisoniorum v. albiflora, 100x, 112,-",
-        "price": 112,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5365.32"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "SUBMATUCANA madisoniorum v. albiflora, 50x, 60,-",
-        "price": 60,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5365.31"
       }
     ]
   },
@@ -15946,7 +15262,7 @@
         "price": 18,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#3418.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#3418.00"
       },
       {
         "siteId": "cact-cz",
@@ -15955,7 +15271,7 @@
         "price": 63,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#3418.10"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#3418.10"
       },
       {
         "siteId": "wonderful-cactus",
@@ -16328,6 +15644,15 @@
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#512.0020.F"
       },
       {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "OBREGONIA denegrii PP 430, San Vincente, Tam., typ. lokalita, (c), 30,-",
+        "price": 30,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#4232.50"
+      },
+      {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
         "productName": "OBREGONIA denegrii RS 600 (25 seeds)",
@@ -16335,6 +15660,15 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#512.0021.D"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "OBREGONIA denegrii, (c), 28,-",
+        "price": 28,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#4230.90"
       },
       {
         "siteId": "kaktusy-webzdarma",
@@ -17557,7 +16891,7 @@
         "price": 28,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#4704.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#4704.00"
       },
       {
         "siteId": "kaktus-koehres",
@@ -17638,7 +16972,7 @@
         "price": 40,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#4704.10"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#4704.10"
       },
       {
         "siteId": "cact-cz",
@@ -17647,7 +16981,7 @@
         "price": 250,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#4704.13"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#4704.13"
       },
       {
         "siteId": "cact-cz",
@@ -17656,7 +16990,7 @@
         "price": 150,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#4704.11"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#4704.11"
       },
       {
         "siteId": "kakteen-cz",
@@ -18120,7 +17454,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana FH 053.1 Marcou Mesa, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-fh-053-1-marcou-mesa-az-10-seeds"
@@ -18138,7 +17472,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana FH 053.6 Central Arizona - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": false,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-fh-053-6-central-arizona-10-seeds"
@@ -18156,7 +17490,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana FH 053.7 Colorado River, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": false,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-fh-053-7-colorado-river-az-10-seeds"
@@ -18174,7 +17508,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana Holbrook (Golfplatz), Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-holbrook-golfplatz-az-10-seeds"
@@ -18201,7 +17535,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana PJR 521 Joseph City, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-pjr-521-joseph-city-az-10-seeds"
@@ -18219,7 +17553,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana SB 571 Navajo Co, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-sb-571-navajo-co-az-10-seeds"
@@ -18255,7 +17589,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana f. maia (DC) s from Cameron, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-f-maia-dc-s-from-cameron-az-10-seeds"
@@ -18264,7 +17598,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana f. maia JB 6 w from Cameron, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-f-maia-jb-6-w-cameron-az-10-seeds"
@@ -18282,7 +17616,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana f. maia Lz 369 s Grand Canyon, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": false,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-f-maia-lz-369-s-grand-canyon-az-10-seeds"
@@ -18300,7 +17634,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana f. maia SB 469 Gray Mt, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-f-maia-sb-469-gray-mts-az-10-seeds"
@@ -18363,7 +17697,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana ssp. fickeisenii Bedrock Canyon, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-ssp-fickeisenii-bedrock-canyon-az-10-seeds"
@@ -18399,7 +17733,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana ssp. fickeisenii Cedar Ridge, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-ssp-fickeisenii-cedar-ridge-az-10-seeds"
@@ -18417,7 +17751,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana ssp. fickeisenii FH 051.0 Hurricane Cliffs, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-ssp-fickeisenii-fh-051-0-hurricane-cliffs-az-10-seeds"
@@ -18435,7 +17769,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana ssp. fickeisenii FH 051.2 Wolf Hole, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": false,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-ssp-fickeisenii-fh-051-2-wolf-hole-az-10-seeds"
@@ -18453,7 +17787,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana ssp. fickeisenii Navajo Trail, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-ssp-fickeisenii-navajo-trail-az-10-seeds"
@@ -18471,7 +17805,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana ssp. fickeisenii PJR 458 Navajo Trail Road, Mohave Co, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-ssp-fickeisenii-pjr-458-navajo-trail-road-mohave-co-az-10-seeds"
@@ -18489,7 +17823,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana ssp. fickeisenii PJR 459 Mt Trumbull Rd, Az  - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-ssp-fickeisenii-pjr-459-mt-trumbull-rd-az-10-seeds"
@@ -18507,7 +17841,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana ssp. fickeisenii PJR 541 Salt Trail Canyon, Coconino Co, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-ssp-fickeisenii-pjr-541-salt-trail-canyon-coconino-co-az-10-seeds"
@@ -18525,7 +17859,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana ssp. fickeisenii PJR 570 Marble Canyon, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-ssp-fickeisenii-pjr-570-marble-canyon-az-10seeds"
@@ -18543,7 +17877,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana ssp. fickeisenii RP 145 Wolf Hole, Mohave Co, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-ssp-fickeisenii-rp-145-mohave-co-az-10-seeds"
@@ -18579,7 +17913,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana ssp. fickeisenii SB 468 Fredonia, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-ssp-fickeisenii-sb-468-fredonia-az-10-seeds"
@@ -18597,7 +17931,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana ssp. fickeisenii SB 903 Houserock Valley, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": false,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-ssp-fickeisenii-sb-903-houserock-valley-az-10-seeds"
@@ -18615,7 +17949,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana ssp. fickeisenii SN 023/1 Mt Trumbull Rd, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-ssp-fickeisenii-sn-023-1-mt-trumbull-rd-az-10-seeds"
@@ -18642,7 +17976,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana v. menzelii JB 2 s Grand Canyon, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-v-menzelii-jb-2-s-grand-canyon-az-10-seeds"
@@ -18660,7 +17994,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana v. menzelii PJR 504 Cataract Canyon, Coconino Co, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-v-menzelii-pjr-504-cataract-canyon-coconino-co-az-10-seeds"
@@ -18696,7 +18030,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana v. menzelii RP 116 Coconino Co, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-v-menzelii-rp-116-coconino-co-az-10-seeds"
@@ -18714,7 +18048,7 @@
         "siteId": "hajek-cactus",
         "siteName": "Hajek Cactus",
         "productName": "Navajoa peeblesiana v. menzelii RP 117 Coconino Co, Az - 10 seeds",
-        "price": 7.12,
+        "price": 7.13,
         "currency": null,
         "inStock": true,
         "productUrl": "https://hajek-cactus.com/products/navajoa-peeblesiana-v-menzelii-rp-117-coconino-co-az-10-seeds"
@@ -19145,7 +18479,7 @@
         "price": 20,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1363.30"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1363.30"
       },
       {
         "siteId": "cact-cz",
@@ -19154,7 +18488,7 @@
         "price": 140,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1363.32"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1363.32"
       },
       {
         "siteId": "cact-cz",
@@ -19163,7 +18497,7 @@
         "price": 70,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1363.31"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1363.31"
       },
       {
         "siteId": "wonderful-cactus",
@@ -20415,24 +19749,6 @@
         "productUrl": "https://hajek-cactus.com/products/echinomastus-erectocentrus-var-acunensis-zj-694a-e-of-florence-pinal-co-az-10-seeds"
       },
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "GYMNOCACTUS beguinii \"papyracanthus\" GM 1222, El Encinal, Zac, (c), 22,-",
-        "price": 22,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1594.74"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "GYMNOCACTUS beguinii \"papyracanthus\" GM 1222, El Encinal, Zac, 50x, 32,-",
-        "price": 32,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1594.75"
-      },
-      {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
         "productName": "GYMNOCACTUS beguinii (100 seeds)",
@@ -20511,7 +19827,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1594.52"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1594.52"
       },
       {
         "siteId": "cact-cz",
@@ -20520,7 +19836,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1594.27"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1594.27"
       },
       {
         "siteId": "cact-cz",
@@ -20529,7 +19845,7 @@
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1595.32"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1595.32"
       },
       {
         "siteId": "cact-cz",
@@ -20538,7 +19854,7 @@
         "price": 79,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1595.33"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1595.33"
       },
       {
         "siteId": "cactus-hobby",
@@ -20552,11 +19868,20 @@
       {
         "siteId": "cact-cz",
         "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "GYMNOCACTUS beguinii LX 176, 50x, 39,-",
+        "price": 39,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1594.23"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
         "productName": "GYMNOCACTUS beguinii LX 176, divoce vytrněný, La Rinconada, NL, , (e), 22,-",
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1594.16"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1594.16"
       },
       {
         "siteId": "cact-cz",
@@ -20565,7 +19890,7 @@
         "price": 285,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1594.24"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1594.24"
       },
       {
         "siteId": "cact-cz",
@@ -20574,7 +19899,7 @@
         "price": 77,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1594.17"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1594.17"
       },
       {
         "siteId": "cact-cz",
@@ -20583,7 +19908,7 @@
         "price": 20,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1594.50"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1594.50"
       },
       {
         "siteId": "cact-cz",
@@ -20592,7 +19917,7 @@
         "price": 70,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1594.51"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1594.51"
       },
       {
         "siteId": "cactus-hobby",
@@ -20615,29 +19940,11 @@
       {
         "siteId": "cact-cz",
         "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "GYMNOCACTUS beguinii margeritae GM 1650, Montelongo, NL, (e), 26,-",
-        "price": 26,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1594.98"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
         "productName": "GYMNOCACTUS beguinii senilis GM 1085.7, El Chiflon, Chiapas, Mex., (e), 26,-",
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1595.03"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "GYMNOCACTUS beguinii sp. Nova GM 2083, Nuevo León (La Cuesta, 1985 m), Mex., (e), 22,-",
-        "price": 22,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1594.60"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1595.03"
       },
       {
         "siteId": "cactus-hobby",
@@ -20718,7 +20025,7 @@
         "price": 34,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1595.60"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1595.60"
       },
       {
         "siteId": "cact-cz",
@@ -20727,7 +20034,7 @@
         "price": 119,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1595.61"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1595.61"
       },
       {
         "siteId": "cact-cz",
@@ -20736,7 +20043,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1594.61"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1594.61"
       },
       {
         "siteId": "malej-jarda",
@@ -21068,15 +20375,6 @@
         "productUrl": "https://www.kaktus-koehres.de/shop/product_info.php?products_id=2241"
       },
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ECHINOMASTUS mariposensis JPH 499, Santa Fe Pino, Coah., (c), 20,-",
-        "price": 20,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1136.45"
-      },
-      {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
         "productName": "ECHINOMASTUS mariposensis Künzler (10 seeds)",
@@ -21129,15 +20427,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#275.0075.A"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "ECHINOMASTUS mariposensis RS 590, Monclova-El Marquez, (c), 20,-",
-        "price": 20,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1136.25"
       },
       {
         "siteId": "cactus-hobby",
@@ -22512,7 +21801,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5347.57"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5347.57"
       },
       {
         "siteId": "cact-cz",
@@ -22521,7 +21810,7 @@
         "price": 77,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5347.58"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5347.58"
       },
       {
         "siteId": "cact-cz",
@@ -22530,7 +21819,7 @@
         "price": 24,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5347.54"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5347.54"
       },
       {
         "siteId": "cact-cz",
@@ -22539,16 +21828,7 @@
         "price": 84,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5347.59"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "STROMBOCACTUS esperanzae GM 1538, Alamos, Gua., červený květ! 500x, 320,-",
-        "price": 320,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5347.46"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5347.59"
       },
       {
         "siteId": "cact-cz",
@@ -22557,7 +21837,7 @@
         "price": 20,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5347.49"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5347.49"
       },
       {
         "siteId": "cact-cz",
@@ -22566,7 +21846,7 @@
         "price": 63,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5347.50"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5347.50"
       },
       {
         "siteId": "cact-cz",
@@ -22575,7 +21855,7 @@
         "price": 290,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5347.53"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5347.53"
       },
       {
         "siteId": "cact-cz",
@@ -22584,7 +21864,7 @@
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5347.51"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5347.51"
       },
       {
         "siteId": "cact-cz",
@@ -22593,7 +21873,7 @@
         "price": 84,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5347.52"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5347.52"
       },
       {
         "siteId": "rare-cacti-top",
@@ -23081,7 +22361,7 @@
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5346.90"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5346.90"
       },
       {
         "siteId": "cactus-hobby",
@@ -23108,7 +22388,7 @@
         "price": 91,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5346.80"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5346.80"
       },
       {
         "siteId": "cact-cz",
@@ -23117,7 +22397,7 @@
         "price": 320,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5346.81"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5346.81"
       },
       {
         "siteId": "cact-cz",
@@ -23126,7 +22406,7 @@
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5346.70"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5346.70"
       },
       {
         "siteId": "cactus-hobby",
@@ -23243,7 +22523,7 @@
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5346.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5346.00"
       },
       {
         "siteId": "kaktus-koehres",
@@ -23587,15 +22867,6 @@
         "productUrl": "https://www.kaktus-koehres.de/shop/product_info.php?products_id=3234"
       },
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS dickisoniae GM 2063, Aramberri, NL, (e), 22,-",
-        "price": 22,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5709.44"
-      },
-      {
         "siteId": "cactus-moravia",
         "siteName": "Cactus Moravia",
         "productName": "TURBINICARPUS dickisoniae delicate bright white spines TCG 14001 El Olmo A Nuevo León México",
@@ -23652,38 +22923,11 @@
       {
         "siteId": "cact-cz",
         "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS flaviflorus GM 1529, La Polvora, SLP, (e), 22,-",
-        "price": 22,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5710.50"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
         "productName": "TURBINICARPUS flaviflorus GM 588.5, Santa Rita, (e), 26,-",
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5710.52"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS flaviflorus PP 1251 (GM 588.5; Lau 1185), Santa Rita, SLP, (e), 20,-",
-        "price": 20,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5710.62"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS flaviflorus PP 1251 (GM 588.5; Lau 1185), Santa Rita, SLP, 50x, 35,-",
-        "price": 35,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5710.64"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5710.52"
       },
       {
         "siteId": "cactus-hobby",
@@ -23701,7 +22945,7 @@
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5710.10"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5710.10"
       },
       {
         "siteId": "cact-cz",
@@ -23710,7 +22954,7 @@
         "price": 49,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5710.20"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5710.20"
       },
       {
         "siteId": "cactus-hobby",
@@ -23899,7 +23143,7 @@
         "price": 154,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5712.52"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5712.52"
       },
       {
         "siteId": "cact-cz",
@@ -23908,7 +23152,7 @@
         "price": 554,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5712.53"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5712.53"
       },
       {
         "siteId": "cact-cz",
@@ -23917,7 +23161,7 @@
         "price": 77,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5712.51"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5712.51"
       },
       {
         "siteId": "cact-cz",
@@ -23926,7 +23170,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5712.50"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5712.50"
       },
       {
         "siteId": "cactus-hobby",
@@ -23983,15 +23227,6 @@
         "productUrl": "https://cactus-moravia.eu/wp-content/uploads/2026/11/COMMON__COLUMNAR_CACTI_SPECIAL_SEEDLIST_DECEMBER_2026_JANUARY_2027.xlsx#CCCS-3463"
       },
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS heliae GM 2098, Gonzalez, Hid., (e), 22,-",
-        "price": 22,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5713.04"
-      },
-      {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
         "productName": "TURBINICARPUS heliae RS 504 b (100 seeds)",
@@ -24025,7 +23260,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5713.06"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5713.06"
       },
       {
         "siteId": "cact-cz",
@@ -24034,7 +23269,7 @@
         "price": 77,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5713.07"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5713.07"
       },
       {
         "siteId": "cact-cz",
@@ -24043,7 +23278,16 @@
         "price": 285,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5713.08"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5713.08"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "TURBINICARPUS heliae RS 504B, Actopán- Ixmiquilpán, Hidalgo, miniaturka, bílý květ, 50x, 39,-",
+        "price": 39,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5713.09"
       },
       {
         "siteId": "cactus-moravia",
@@ -24057,29 +23301,11 @@
       {
         "siteId": "cact-cz",
         "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS klinkerianus GM 037, (MK 51.305, SB 275) Eltr. Huizache, SLP, 100x, 91,-",
-        "price": 91,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5714.52"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
         "productName": "TURBINICARPUS klinkerianus GM 037, (MK 51.305, SB 275) Eltr. Huizache, SLP, spirálovité trny, (e), 26,-",
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5714.51"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS klinkerianus GM 037, (MK 51.305, SB 295) Eltr. Huizache, SLP, 500x, 280,-",
-        "price": 280,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5714.55"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5714.51"
       },
       {
         "siteId": "cact-cz",
@@ -24088,7 +23314,7 @@
         "price": 18,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5715.58"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5715.58"
       },
       {
         "siteId": "cact-cz",
@@ -24097,7 +23323,7 @@
         "price": 126,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5715.60"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5715.60"
       },
       {
         "siteId": "cact-cz",
@@ -24106,7 +23332,7 @@
         "price": 63,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5715.59"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5715.59"
       },
       {
         "siteId": "kaktus-koehres",
@@ -24340,7 +23566,7 @@
         "price": 18,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5714.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5714.00"
       },
       {
         "siteId": "cact-cz",
@@ -24349,7 +23575,7 @@
         "price": 63,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5714.20"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5714.20"
       },
       {
         "siteId": "cact-cz",
@@ -24358,7 +23584,7 @@
         "price": 235,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5714.21"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5714.21"
       },
       {
         "siteId": "cactus-hobby",
@@ -24505,15 +23731,6 @@
         "productUrl": "https://www.kaktus-koehres.de/shop/product_info.php?products_id=4554"
       },
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS macrochele GM 1099, San Antonio, SLP, (e), 26,-",
-        "price": 26,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5722.12"
-      },
-      {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
         "productName": "TURBINICARPUS macrochele MZ 071 (25 seeds)",
@@ -24637,7 +23854,7 @@
         "price": 70,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5722.22"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5722.22"
       },
       {
         "siteId": "cact-cz",
@@ -24646,7 +23863,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5722.20"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5722.20"
       },
       {
         "siteId": "cactus-hobby",
@@ -24673,7 +23890,7 @@
         "price": 12,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5722.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5722.00"
       },
       {
         "siteId": "cact-cz",
@@ -24682,7 +23899,7 @@
         "price": 84,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5722.02"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5722.02"
       },
       {
         "siteId": "cact-cz",
@@ -24691,7 +23908,7 @@
         "price": 42,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5722.01"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5722.01"
       },
       {
         "siteId": "cactus-hobby",
@@ -24804,11 +24021,11 @@
       {
         "siteId": "cact-cz",
         "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS nikolae KPP 2106 (LK 23/13), San Pedro, SLP, (e), 56,-",
+        "productName": "TURBINICARPUS nikolae KPP 2106 (LK 23/13, GM 1792), San Pedro, SLP, (e), 56,-",
         "price": 56,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5722.96"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5722.96"
       },
       {
         "siteId": "cact-cz",
@@ -24817,7 +24034,7 @@
         "price": 196,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5722.97"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5722.97"
       },
       {
         "siteId": "cactus-hobby",
@@ -24853,7 +24070,7 @@
         "price": 20,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5722.94"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5722.94"
       },
       {
         "siteId": "cact-cz",
@@ -24862,7 +24079,7 @@
         "price": 150,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5722.95"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5722.95"
       },
       {
         "siteId": "cactus-hobby",
@@ -24898,7 +24115,7 @@
         "price": 30,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5724.60"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5724.60"
       },
       {
         "siteId": "cactus-hobby",
@@ -25051,7 +24268,7 @@
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5728.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5728.00"
       },
       {
         "siteId": "cact-cz",
@@ -25060,7 +24277,7 @@
         "price": 46,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5728.11"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5728.11"
       },
       {
         "siteId": "cactus-hobby",
@@ -25159,7 +24376,7 @@
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5734.46"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5734.46"
       },
       {
         "siteId": "cact-cz",
@@ -25168,7 +24385,7 @@
         "price": 63,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5734.47"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5734.47"
       },
       {
         "siteId": "cactus-hobby",
@@ -25366,7 +24583,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5734.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5734.00"
       },
       {
         "siteId": "cactus-hobby",
@@ -25894,7 +25111,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5709.13"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5709.13"
       },
       {
         "siteId": "cact-cz",
@@ -25903,7 +25120,16 @@
         "price": 63,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5709.14"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5709.14"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "TURBINICARPUS alonsoi GM 024, Adjuntas, Xichu, Gto., 50x, 32,-",
+        "price": 32,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5709.15"
       },
       {
         "siteId": "cactus-hobby",
@@ -25948,7 +25174,7 @@
         "price": 77,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5709.11"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5709.11"
       },
       {
         "siteId": "cact-cz",
@@ -25957,7 +25183,7 @@
         "price": 284,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5709.12"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5709.12"
       },
       {
         "siteId": "cact-cz",
@@ -25966,7 +25192,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5709.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5709.00"
       },
       {
         "siteId": "cact-cz",
@@ -25975,7 +25201,7 @@
         "price": 36,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5709.10"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5709.10"
       },
       {
         "siteId": "cactus-hobby",
@@ -26325,7 +25551,7 @@
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5713.22"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5713.22"
       },
       {
         "siteId": "cactus-hobby",
@@ -26436,7 +25662,7 @@
         "price": 18,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1598.58"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1598.58"
       },
       {
         "siteId": "cactus-hobby",
@@ -26598,7 +25824,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5718.15"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5718.15"
       },
       {
         "siteId": "cact-cz",
@@ -26607,7 +25833,16 @@
         "price": 77,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5718.16"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5718.16"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "TURBINICARPUS laui RS 628, Villa Juarez, SLP, 50x, 39,-",
+        "price": 39,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5718.19"
       },
       {
         "siteId": "cactus-hobby",
@@ -26725,7 +25960,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5720.07"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5720.07"
       },
       {
         "siteId": "cactus-hobby",
@@ -27135,15 +26370,6 @@
         "productUrl": "https://www.kaktus-koehres.de/shop/product_info.php?products_id=4558"
       },
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS krainzianus minimus GM 964, Deboxtha, Hid., (e), 22,-",
-        "price": 22,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5716.32"
-      },
-      {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
         "productName": "TURBINICARPUS krainzianus ssp. minimus (10 seeds)",
@@ -27330,16 +26556,7 @@
         "price": 14,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5726.51"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS pseudomacrochele MZ 712, San Jose, Qro., 50x, 49,-",
-        "price": 49,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5726.52"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5726.51"
       },
       {
         "siteId": "cact-cz",
@@ -27348,7 +26565,7 @@
         "price": 15,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5726.11"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5726.11"
       },
       {
         "siteId": "cact-cz",
@@ -27357,7 +26574,7 @@
         "price": 105,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5726.13"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5726.13"
       },
       {
         "siteId": "cact-cz",
@@ -27366,7 +26583,7 @@
         "price": 380,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5726.14"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5726.14"
       },
       {
         "siteId": "cact-cz",
@@ -27375,7 +26592,7 @@
         "price": 52,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5726.12"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5726.12"
       },
       {
         "siteId": "cactus-hobby",
@@ -27393,7 +26610,7 @@
         "price": 18,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5726.60"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5726.60"
       },
       {
         "siteId": "cactus-hobby",
@@ -27492,7 +26709,7 @@
         "price": 18,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5726.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5726.00"
       },
       {
         "siteId": "cact-cz",
@@ -27501,7 +26718,7 @@
         "price": 56,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5726.10"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5726.10"
       },
       {
         "siteId": "wonderful-cactus",
@@ -28228,15 +27445,6 @@
         "productUrl": "https://www.kaktus-koehres.de/shop/product_info.php?products_id=1564"
       },
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS pseudopectinatus GM 1249, Dr Arroyo, NL, (e), 22,-",
-        "price": 22,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5727.41"
-      },
-      {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
         "productName": "TURBINICARPUS pseudopectinatus v.rubriflorus MK (25 seeds)",
@@ -28244,15 +27452,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#670.1254.D"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS pseudopectinatus var. rubriflorus PP 595 (MZ 736), KM 90, Dr. Arroyo, NL, (e), 28,-",
-        "price": 28,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5727.30"
       },
       {
         "siteId": "adblps",
@@ -28487,7 +27686,7 @@
         "price": 30,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1600.11"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1600.11"
       },
       {
         "siteId": "cactus-hobby",
@@ -28559,7 +27758,34 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1606.51"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1606.51"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "GYMNOCACTUS saueri MZ 1204, Jaumave, Nogales, Tam., (c), 24,-",
+        "price": 24,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1606.40"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "GYMNOCACTUS saueri MZ 1204, Jaumave, Nogales, Tam., 100x, 168,-",
+        "price": 168,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1606.45"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "GYMNOCACTUS saueri MZ 1204, Jaumave, Nogales, Tam., 50x, 84,-",
+        "price": 84,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1606.41"
       },
       {
         "siteId": "cactus-hobby",
@@ -28578,6 +27804,24 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#345.0048.D"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "GYMNOCACTUS saueri ssp. gonzalezii PP 1234, Rancho Chapala, Tam., (c), 18,-",
+        "price": 18,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1606.20"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "GYMNOCACTUS saueri ssp. gonzalezii PP 1234, Rancho Chapala, Tam., 50x, 63,-",
+        "price": 63,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1606.21"
       },
       {
         "siteId": "cactus-moravia",
@@ -28605,6 +27849,15 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://cactus-moravia.eu/wp-content/uploads/2026/11/COMMON__COLUMNAR_CACTI_SPECIAL_SEEDLIST_DECEMBER_2026_JANUARY_2027.xlsx#CCCS-3186"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "GYMNOCACTUS saueri ssp. nelissae PP 462 (MZ 626), Bustamante, SLP, (c), 18,-",
+        "price": 18,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1606.60"
       },
       {
         "siteId": "cactus-hobby",
@@ -28811,7 +28064,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1606.11"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1606.11"
       },
       {
         "siteId": "cactus-hobby",
@@ -29309,15 +28562,6 @@
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#670.0950.D"
       },
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS rioverdensis GM 1535, Plazuela, SLP, (e), 22,-",
-        "price": 22,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5729.24"
-      },
-      {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
         "productName": "TURBINICARPUS rioverdensis MZ 340 (100 seeds)",
@@ -29435,15 +28679,6 @@
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#670.1011.D"
       },
       {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS schmiedickeanus boedeckerianus GM 1512, La Trinidad, NL, (c), 18,-",
-        "price": 18,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5732.42"
-      },
-      {
         "siteId": "cactus-hobby",
         "siteName": "Cactus Hobby",
         "productName": "TURBINICARPUS schmiedickeanus ssp.flaviflorus VM 1016 (25 seeds)",
@@ -29451,24 +28686,6 @@
         "currency": "CZK",
         "inStock": null,
         "productUrl": "https://www.cactus-hobby.eu/wp-content/uploads/2026/11/Cactus-hobby_2026_R1.xlsx#670.1251.D"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS schmiedickeanus, (e), 22,-",
-        "price": 22,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5731.00"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS schmiedickeanus, 50x, 34,-",
-        "price": 34,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5731.21"
       },
       {
         "siteId": "succseed",
@@ -30310,7 +29527,7 @@
         "price": 32,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1610.15"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1610.15"
       },
       {
         "siteId": "cact-cz",
@@ -30319,7 +29536,7 @@
         "price": 18,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1610.13"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1610.13"
       },
       {
         "siteId": "cactus-hobby",
@@ -30337,7 +29554,7 @@
         "price": 18,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1608.20"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1608.20"
       },
       {
         "siteId": "cact-cz",
@@ -30346,7 +29563,7 @@
         "price": 63,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1608.21"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1608.21"
       },
       {
         "siteId": "cactus-hobby",
@@ -30373,7 +29590,7 @@
         "price": 18,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1608.23"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1608.23"
       },
       {
         "siteId": "cact-cz",
@@ -30382,7 +29599,7 @@
         "price": 63,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1608.24"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1608.24"
       },
       {
         "siteId": "cactus-hobby",
@@ -30481,7 +29698,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1610.18"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1610.18"
       },
       {
         "siteId": "cact-cz",
@@ -30490,7 +29707,7 @@
         "price": 77,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1610.19"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1610.19"
       },
       {
         "siteId": "cact-cz",
@@ -30499,7 +29716,16 @@
         "price": 284,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1610.20"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1610.20"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "GYMNOCACTUS subterraneus var. booleanus MZ 643, Sta. Clara, NL, 50x, 39,-",
+        "price": 39,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1610.21"
       },
       {
         "siteId": "succseed",
@@ -30748,16 +29974,25 @@
         "price": 12,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5735.40"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5735.40"
       },
       {
         "siteId": "cact-cz",
         "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS swobodae MZ 296, Rayones, NL, 50x, 56,-",
-        "price": 56,
+        "productName": "TURBINICARPUS swobodae MZ 296, Rayones, NL, 100x, 84,-",
+        "price": 84,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5735.41"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5735.42"
+      },
+      {
+        "siteId": "cact-cz",
+        "siteName": "Cact.cz (Chrudimský kaktusář)",
+        "productName": "TURBINICARPUS swobodae MZ 296, Rayones, NL, 50x, 42,-",
+        "price": 42,
+        "currency": "CZK",
+        "inStock": null,
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5735.41"
       },
       {
         "siteId": "cactus-hobby",
@@ -30775,7 +30010,7 @@
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5735.20"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5735.20"
       },
       {
         "siteId": "cact-cz",
@@ -30784,7 +30019,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5735.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5735.00"
       },
       {
         "siteId": "cact-cz",
@@ -30793,7 +30028,7 @@
         "price": 38,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5735.01"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5735.01"
       },
       {
         "siteId": "hajek-cactus",
@@ -31146,7 +30381,7 @@
         "price": 30,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5737.14"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5737.14"
       },
       {
         "siteId": "cactus-hobby",
@@ -31200,7 +30435,7 @@
         "price": 70,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5737.18"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5737.18"
       },
       {
         "siteId": "cact-cz",
@@ -31209,34 +30444,7 @@
         "price": 20,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5737.16"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS valdezianus v. albiflorus, (c), 12,-",
-        "price": 12,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5737.20"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS valdezianus v. albiflorus, 50x, 70,-",
-        "price": 70,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5737.32"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS valdezianus v. albiflorus, Matehuala, SLP, (c), 24,-",
-        "price": 24,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5737.31"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5737.16"
       },
       {
         "siteId": "cactus-hobby",
@@ -31250,29 +30458,11 @@
       {
         "siteId": "cact-cz",
         "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS valdezianus, husté bílé trny, 100x, 91,-",
-        "price": 91,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5737.03"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS valdezianus, husté bílé trny, 50x, 46,-",
-        "price": 46,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5737.02"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
         "productName": "TURBINICARPUS valdezianus, miniaturka, (e), 26,-",
         "price": 26,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5737.00"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#5737.00"
       },
       {
         "siteId": "succseed",
@@ -31489,7 +30679,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1612.23"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1612.23"
       },
       {
         "siteId": "cact-cz",
@@ -31498,7 +30688,7 @@
         "price": 77,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1612.24"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1612.24"
       },
       {
         "siteId": "cact-cz",
@@ -31507,7 +30697,7 @@
         "price": 22,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1612.25"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1612.25"
       },
       {
         "siteId": "cactus-hobby",
@@ -31525,7 +30715,7 @@
         "price": 20,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1612.22"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1612.22"
       },
       {
         "siteId": "cact-cz",
@@ -31534,7 +30724,7 @@
         "price": 70,
         "currency": "CZK",
         "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#1612.30"
+        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v5.pdf#1612.30"
       },
       {
         "siteId": "kaktus-koehres",
@@ -31607,15 +30797,6 @@
         "currency": null,
         "inStock": null,
         "productUrl": "https://www.succseed.com/en/seeds-cacti/gymnocactus/gymnocactus-viereckii-ssp-reconditus-el-carrizo-tam.html"
-      },
-      {
-        "siteId": "cact-cz",
-        "siteName": "Cact.cz (Chrudimský kaktusář)",
-        "productName": "TURBINICARPUS viereckii reconditus GM 1840, La Roca, Tam, (e), 22,-",
-        "price": 22,
-        "currency": "CZK",
-        "inStock": null,
-        "productUrl": "https://www.cact.cz/files/dokumenty/2027/katalog-2027_v1.pdf#5737.35"
       },
       {
         "siteId": "adblps",
