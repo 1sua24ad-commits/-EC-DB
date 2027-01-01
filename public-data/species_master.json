@@ -1859,7 +1859,7 @@
         "siteId": "malej-jarda",
         "siteName": "Zahradnictví Malej Jarda",
         "productName": "Ariocarpus fissuratus hintonii f. GCG 11003 Sierra Jicote, SLP (100 SEEDS)",
-        "price": 12.25,
+        "price": 12.24,
         "currency": "EUR",
         "inStock": true,
         "productUrl": "https://www.malej-jarda.cz/en/ariocarpus-fissuratus-hintonii-f--gcg-11003-sierra-jicote--slp--100-seeds/"
@@ -3170,7 +3170,7 @@
         "siteId": "malej-jarda",
         "siteName": "Zahradnictví Malej Jarda",
         "productName": "Ariocarpus kotschoubeyanus macdowellii RS 134 Hipolito, Coah.  (10 SEEDS)",
-        "price": 2.25,
+        "price": 2.24,
         "currency": "EUR",
         "inStock": true,
         "productUrl": "https://www.malej-jarda.cz/en/ariocarpus-kotschoubeyanus-macdowellii-rs-134-hipolito--coah--10-seeds/"
@@ -3287,7 +3287,7 @@
         "siteId": "adblps",
         "siteName": "ADBLPS",
         "productName": "Ariocarpus kotschoubeyanus v. elephantidens [MG_30/96] (ref 1895)",
-        "price": 1.4,
+        "price": null,
         "currency": "EUR",
         "inStock": null,
         "productUrl": "https://adblps-graines-cactus.com/liste_graines.html#ref_1895"
@@ -8806,7 +8806,7 @@
         "siteId": "malej-jarda",
         "siteName": "Zahradnictví Malej Jarda",
         "productName": "Aztekium ritteri f.pentacostatum GCG 10002 Sierra Animas,NL (100 SEEDS)",
-        "price": 20.42,
+        "price": 20.41,
         "currency": "EUR",
         "inStock": true,
         "productUrl": "https://www.malej-jarda.cz/en/aztekium-ritteri-f-pentacostatum-gcg-10002-sierra-animas-nl--100-seeds/"
@@ -8824,7 +8824,7 @@
         "siteId": "malej-jarda",
         "siteName": "Zahradnictví Malej Jarda",
         "productName": "Aztekium ritterii f.rotundum GCG 10887, El Barreal II., N of Rayones, NL (100 SEEDS)",
-        "price": 24.5,
+        "price": 24.49,
         "currency": "EUR",
         "inStock": true,
         "productUrl": "https://www.malej-jarda.cz/en/aztekium-ritterii-f-rotundum-gcg-10887--el-barreal-ii-n-of-rayones--nl--100-seeds/"
@@ -8833,7 +8833,7 @@
         "siteId": "malej-jarda",
         "siteName": "Zahradnictví Malej Jarda",
         "productName": "Aztekium ritterii f.rotundum GCG 10887, El Barreal II., N of Rayones, NL (1000 SEEDS)",
-        "price": 163.33,
+        "price": 163.27,
         "currency": "EUR",
         "inStock": true,
         "productUrl": "https://www.malej-jarda.cz/en/aztekium-ritterii-f-rotundum-gcg-10887--el-barreal-ii-n-of-rayones--nl--1000-seeds/"
@@ -9121,7 +9121,7 @@
         "siteId": "malej-jarda",
         "siteName": "Zahradnictví Malej Jarda",
         "productName": "Copiapoa cinerea cinerea f.australis  GCG 15251 SW end of Quebrada Zanjones II., S of Taltal, Chile (10 SEEDS)   VERY RARE",
-        "price": 9.19,
+        "price": 9.18,
         "currency": "EUR",
         "inStock": false,
         "productUrl": "https://www.malej-jarda.cz/en/copiapoa-cinerea-cinerea-f-australis--gcg-15251-sw-end-of-quebrada-zanjones-ii-s-of-taltal--chile--10-seeds--very-rare/"
@@ -9756,7 +9756,7 @@
         "siteId": "malej-jarda",
         "siteName": "Zahradnictví Malej Jarda",
         "productName": "Copiapoa solaris GCG 20012 Quebrada Botija II, Chile ( 100 SEEDS)",
-        "price": 73.5,
+        "price": 73.47,
         "currency": "EUR",
         "inStock": false,
         "productUrl": "https://www.malej-jarda.cz/en/copiapoa-solaris-gcg-20012-quebrada-botija-ii--chile-100-seeds/"
@@ -9765,7 +9765,7 @@
         "siteId": "malej-jarda",
         "siteName": "Zahradnictví Malej Jarda",
         "productName": "Copiapoa solaris GCG 20013 Quebrada El Cobre, Chile ( 10 SEEDS)",
-        "price": 12.66,
+        "price": 12.65,
         "currency": "EUR",
         "inStock": false,
         "productUrl": "https://www.malej-jarda.cz/en/copiapoa-solaris-gcg-20013-quebrada-el-cobre--chile-100-seeds/"
@@ -9774,7 +9774,7 @@
         "siteId": "malej-jarda",
         "siteName": "Zahradnictví Malej Jarda",
         "productName": "Copiapoa solaris GCGJD 16052, Quebrada Botija, Chile (100 SEEDS)",
-        "price": 73.5,
+        "price": 73.47,
         "currency": "EUR",
         "inStock": false,
         "productUrl": "https://www.malej-jarda.cz/en/copiapoa-solaris-gcgjd-16052--quebrada-botija--chile--100-seeds/"
@@ -13441,7 +13441,7 @@
       {
         "siteId": "adblps",
         "siteName": "ADBLPS",
-        "productName": "Mammillaria carmenae L_1363 aiguillons rouges (hybride naturel avec laui [doute]) > Novillo 1600m/TAMPS/Mexique [DH_526/99_pro_parte1] (ref 878)",
+        "productName": "Mammillaria carmenae L_1363 aiguillons rouges (hybride naturel avec laui {doute}) > Novillo 1600m/TAMPS/Mexique [DH_526/99_pro_parte1] (ref 878)",
         "price": null,
         "currency": "EUR",
         "inStock": null,
@@ -18665,7 +18665,7 @@
         "siteId": "adblps",
         "siteName": "ADBLPS",
         "productName": "Pelecyphora aselliformis v. giganteus' LH_1042 [VCh/16] (ref 9426)",
-        "price": null,
+        "price": 2.1,
         "currency": "EUR",
         "inStock": null,
         "productUrl": "https://adblps-graines-cactus.com/liste_graines.html#ref_9426"
@@ -26257,7 +26257,7 @@
         "siteId": "malej-jarda",
         "siteName": "Zahradnictví Malej Jarda",
         "productName": "Turbinicarpus (Rapicactus) mandragora pailanus GCG 12778 Valle de Los Parreňos, Sierra de la Paila, Coah. (10 SEEDS)",
-        "price": 2.25,
+        "price": 2.24,
         "currency": "EUR",
         "inStock": true,
         "productUrl": "https://www.malej-jarda.cz/en/turbinicarpus--rapicactus--mandragora-pailanus-gcg-12778-valle-de-los-parrenos--sierra-de-la-paila--coah-10-seeds/"
@@ -30981,7 +30981,7 @@
         "siteId": "malej-jarda",
         "siteName": "Zahradnictví Malej Jarda",
         "productName": "Uebelmannia buiningii  RNK 53  Minas Geraís, Brasil (5 SEEDS)",
-        "price": 8.17,
+        "price": 8.16,
         "currency": "EUR",
         "inStock": true,
         "productUrl": "https://www.malej-jarda.cz/en/uebelmannia-buiningii--rnk-53--minas-gerais--brasil--5-seeds/"
@@ -30999,7 +30999,7 @@
         "siteId": "malej-jarda",
         "siteName": "Zahradnictví Malej Jarda",
         "productName": "Uebelmannia buiningii f.red epidermis RNK 52 Tromba d´Anta, Minas Geraís, Brasil (5 SEEDS)",
-        "price": 8.17,
+        "price": 8.16,
         "currency": "EUR",
         "inStock": true,
         "productUrl": "https://www.malej-jarda.cz/en/uebelmannia-buiningii-f-red-epidermis-rnk-52-tromba-d--anta--minas-gerais--brasil--5-seeds/"
@@ -31109,7 +31109,7 @@
         "siteId": "malej-jarda",
         "siteName": "Zahradnictví Malej Jarda",
         "productName": "Uebelmannia antoanensis (meninensis-gummifera) GCG 20037",
-        "price": 15.52,
+        "price": 15.51,
         "currency": "EUR",
         "inStock": true,
         "productUrl": "https://www.malej-jarda.cz/en/uebelmannia-antoanensis--meninensis-gummifera--gcg-20037/"
@@ -31118,7 +31118,7 @@
         "siteId": "malej-jarda",
         "siteName": "Zahradnictví Malej Jarda",
         "productName": "Uebelmannia gummifera giganthea GCG 20036 Penha Franca (10 SEEDS)",
-        "price": 15.52,
+        "price": 15.51,
         "currency": "EUR",
         "inStock": false,
         "productUrl": "https://www.malej-jarda.cz/en/uebelmannia-gummifera-giganthea-gcg-20036-penha-franca--10-seeds/"
@@ -31127,7 +31127,7 @@
         "siteId": "malej-jarda",
         "siteName": "Zahradnictví Malej Jarda",
         "productName": "Uebelmannia gummifera new locality GCG 20035 Penha Franca (10 SEEDS)",
-        "price": 15.52,
+        "price": 15.51,
         "currency": "EUR",
         "inStock": false,
         "productUrl": "https://www.malej-jarda.cz/en/uebelmannia-gummifera-new-locality-gcg-20035-penha-franca--10-seeds/"
@@ -31136,7 +31136,7 @@
         "siteId": "malej-jarda",
         "siteName": "Zahradnictví Malej Jarda",
         "productName": "Uebelmannia meninensis GCG 16890 Pedra Menina, Minas Geraís, Brasil (10 SEEDS)",
-        "price": 12.25,
+        "price": 12.24,
         "currency": "EUR",
         "inStock": false,
         "productUrl": "https://www.malej-jarda.cz/en/uebelmannia-meninensis-gcg-16890-pedra-menina--minas-gerais--brasil--10-seeds/"
@@ -31665,7 +31665,7 @@
         "siteId": "malej-jarda",
         "siteName": "Zahradnictví Malej Jarda",
         "productName": "Uebelmannia pectinifera f.nova RNK 98 8km E of U.eriocactoides (10 SEEDS)",
-        "price": 8.17,
+        "price": 8.16,
         "currency": "EUR",
         "inStock": true,
         "productUrl": "https://www.malej-jarda.cz/en/uebelmannia-pectinifera-f-nova-rnk-98-8km-e-of-u-eriocactoides--10-seeds/"
@@ -31746,7 +31746,7 @@
         "siteId": "malej-jarda",
         "siteName": "Zahradnictví Malej Jarda",
         "productName": "Uebelmannia pseudopectinifera RNK 39 f. the most southern of the genus, S of Guinda, Trinta Reis, Minas Geraís, Brasil (10 SEEDS)",
-        "price": 5.72,
+        "price": 5.71,
         "currency": "EUR",
         "inStock": true,
         "productUrl": "https://www.malej-jarda.cz/en/uebelmannia-pseudopectinifera-rnk-39-f--the-most-southern-of-the-genus--s-of-guinda--trinta-reis--minas-gerais--brasil--10-seeds/"
